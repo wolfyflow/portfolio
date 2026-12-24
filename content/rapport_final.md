@@ -386,7 +386,7 @@ Le projet QGIS permet de consulter les couches géographiques et de retrouver la
 
 ### 9.4. Accès aux géodonnées
 
-[Accéder aux géodonnées et aux fichiers du projet sur OneDrive](LIEN_ONEDRIVE_A_REMPLACER)
+[Accéder aux géodonnées et aux fichiers du projet sur OneDrive](https://unils-my.sharepoint.com/:f:/r/personal/lou_cusin_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Flou%5Fcusin%5Funil%5Fch%2FDocuments%2Fcusin%5Flou%5Fprojet%5Fpersonnel%5Fgeoinformatique&share=cgrA8jYifHHWTautAp0T9FRFEgUDmPMLqEQkRN%2Du6P2Qlppm2g)
 
 Le code Python, les traitements et les résultats statistiques complémentaires sont également présentés dans la rubrique « Mon projet » de ce site.
 
