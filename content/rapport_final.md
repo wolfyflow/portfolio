@@ -219,7 +219,7 @@ Il n'est donc pas possible d'affirmer que certaines communes de la Broye sont si
 Afin de représenter spatialement les résultats de mon analyse statistique, j'ai réalisé une carte dans QGIS illustrant les écarts entre le nombre d'arrêts de transports publics observé et le nombre estimé par le modèle de régression linéaire.
 
 Cette carte permet de visualiser les différences entre les communes fribourgeoises en tenant compte de leur population et de leur superficie, avec une attention particulière portée au district de la Broye.
-![Carte finale](https://raw.githubusercontent.com/wolfyflow/portfolio/main/content/img/carte_finale.png)
+![Carte finale](https://raw.githubusercontent.com/wolfyflow/portfolio/main/content/carte_finale.png)
 *Figure 1 – Les communes de la Broye ont-elles autant d'arrêts de transports publics que prévu ? Écart entre le nombre d'arrêts observé et le nombre estimé selon la population et la superficie des communes fribourgeoises. Réalisation : Lou Cusin, 24 décembre 2026.*
 
 ### 5.2. Choix cartographiques
