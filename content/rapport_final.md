@@ -386,7 +386,7 @@ Le projet QGIS permet de consulter les couches géographiques et de retrouver la
 
 ### 9.4. Accès aux géodonnées
 
-[Télécharger le projet complet et les géodonnées (ZIP)](https://unils-my.sharepoint.com/:u:/r/personal/lou_cusin_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Flou%5Fcusin%5Funil%5Fch%2FDocuments%2Fcusin%5Flou%5Fprojet%2Ezip&parent=%2Fpersonal%2Flou%5Fcusin%5Funil%5Fch%2FDocuments&share=cQq0TT4Pi%2DCIRLRkTamoXI2HEgUD2axGHtU%5Fujo%2DeXVaOhqjsQ)
+[Télécharger le projet complet et les géodonnées (ZIP)](https://unils-my.sharepoint.com/:u:/r/personal/lou_cusin_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Flou%5Fcusin%5Funil%5Fch%2FDocuments%2Fcusin%5Flou%5Fprojet%2Ezip&parent=%2Fpersonal%2Flou%5Fcusin%5Funil%5Fch%2FDocuments&share=cQrmCoDvmFzpT5vILQGSq50sEgUDZt66UVSQJvtXgRIF2wWKKQ)
 
 Le code Python, les traitements et les résultats statistiques complémentaires sont également présentés dans la rubrique « Mon projet » de ce site.
 
