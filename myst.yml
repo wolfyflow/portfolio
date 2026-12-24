@@ -12,6 +12,7 @@ project:
     - file: content/portfolio.md
     - file: content/rapport_final.md
     - file: content/mon_projet.ipynb
+      title: Mon projet
     
 site:
   template: book-theme
