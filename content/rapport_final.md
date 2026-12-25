@@ -211,7 +211,7 @@ Le notebook peut charger directement les couches sources du GeoPackage fourni lo
 
 Les chemins sont relatifs et la graine aléatoire est fixée. La reproductibilité du projet a été vérifiée sur Google Colab. L'environnement défini dans `environment.yml` a été recréé avec succès à l'aide de Pixi et de Conda sous Python 3.12. Les 26 cellules de code ont été exécutées sans erreur dans les deux environnements, reproduisant les résultats scientifiques et les 11 couches du GeoPackage. L'exécution intégrale du notebook avec Jupyter dans l'environnement Conda a également été validée après isolation de la configuration spécifique à Google Colab.
 
-Le notebook a été réexécuté intégralement avec succès sur Google Colab. L'environnement défini dans `environment.yml` a également été recréé avec Pixi sous Python 3.12.16. Les 26 cellules de code ont été exécutées sans erreur dans cet environnement, en contournant un conflit de configuration du noyau Jupyter de Colab. L'installation avec Conda lui-même n'a pas été testée.
+
 
 ### Téléchargement du projet
 
