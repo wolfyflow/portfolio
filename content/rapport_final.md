@@ -211,7 +211,7 @@ Le notebook peut charger directement les couches sources du GeoPackage fourni lo
 
 Les chemins sont relatifs et la graine aléatoire est fixée. Le notebook a été réexécuté intégralement avec succès sur Google Colab après installation des bibliothèques nécessaires. L'installation exacte de l'environnement Conda n'a toutefois pas été testée.
 
-Le projet QGIS a également été testé après décompression de l'archive.
+Le notebook a été réexécuté intégralement avec succès sur Google Colab. L'environnement défini dans `environment.yml` a également été recréé avec Pixi sous Python 3.12.16. Les 26 cellules de code ont été exécutées sans erreur dans cet environnement, en contournant un conflit de configuration du noyau Jupyter de Colab. L'installation avec Conda lui-même n'a pas été testée.
 
 ### Téléchargement du projet
 
