@@ -193,7 +193,15 @@ Le projet est organisé dans un GeoPackage unique comprenant 11 couches réparti
 | `input` | 1 tableau d'analyse |
 | `results` | 3 couches de résultats |
 
-Les métadonnées renseignent notamment la provenance, les descriptions, les systèmes de coordonnées et l'historique des traitements. Elles sont enregistrées dans le projet QGIS et le GeoPackage. Certaines conditions précises de licence et de redistribution restent à confirmer auprès des fournisseurs.
+Les métadonnées renseignent notamment la provenance, les descriptions, les systèmes de coordonnées et l’historique des traitements. Elles sont enregistrées dans le projet QGIS et le GeoPackage.
+
+Les licences et les conditions d’utilisation des quatre jeux de données sources ont fait l’objet d’une vérification à partir des métadonnées officielles, des conditions générales des portails de téléchargement et de la documentation disponible.
+
+Les données de population et de typologies communales sont publiées sous licence CC BY-SA 4.0. Les limites communales de l’OFS sont mises à disposition selon les conditions OPEN BY, avec obligation de citer la source. Les conditions générales de la plateforme Open Data TP Suisse autorisent la réutilisation des données sous réserve d’attribution et de mise à jour.
+
+Deux incertitudes subsistent néanmoins : l’existence d’éventuelles restrictions spécifiques à la redistribution des géométries K4 et l’application de l’obligation de mise à jour des données OFT dans le cadre d’une archive scientifique figée destinée à garantir la reproductibilité du projet. Les informations publiques consultées et les fichiers téléchargés n’ont pas permis de lever ces incertitudes. Une confirmation directe auprès des fournisseurs serait nécessaire pour les résoudre définitivement.
+
+Les sources sont référencées dans le rapport et les métadonnées du projet.
 
 La documentation des sources, l'utilisation de formats ouverts, l'organisation des données et la mise à disposition du code contribuent au respect des principes FAIR.
 
