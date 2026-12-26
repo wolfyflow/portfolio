@@ -221,7 +221,9 @@ Les chemins sont relatifs et la graine aléatoire est fixée. La reproductibilit
 
 ## Utilisation de l’intelligence artificielle
 
-Dans le cadre de ce projet, j’ai utilisé l'intelligence artificielle (OpenAI) comme outil d’assistance pour la résolution de problèmes techniques, l’explicitation de certaines étapes méthodologiques, la reformulation de passages du rapport, l’aide à la mise en page ainsi que la vérification de la cohérence du travail final.
+Dans le cadre de ce projet, j’ai utilisé ChatGPT (OpenAI) et Claude (Anthropic) comme outils d’assistance pour la résolution de problèmes techniques, l’explicitation de certaines étapes méthodologiques, la reformulation de passages du rapport, l’aide à la mise en page ainsi que la vérification de la cohérence du travail final.
+
+Ces outils m’ont également aidée à élaborer, générer et corriger du code Python lorsque je rencontrais des difficultés durant la construction de mon projet.
 
 ### Téléchargement du projet
 
