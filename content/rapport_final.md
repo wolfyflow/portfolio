@@ -219,7 +219,9 @@ Le notebook peut charger directement les couches sources du GeoPackage fourni lo
 
 Les chemins sont relatifs et la graine aléatoire est fixée. La reproductibilité du projet a été vérifiée sur Google Colab. L'environnement défini dans `environment.yml` a été recréé avec succès à l'aide de Pixi et de Conda sous Python 3.12. Les 26 cellules de code ont été exécutées sans erreur dans les deux environnements, reproduisant les résultats scientifiques et les 11 couches du GeoPackage. L'exécution intégrale du notebook avec Jupyter dans l'environnement Conda a également été validée après isolation de la configuration spécifique à Google Colab.
 
+## Utilisation de l’intelligence artificielle
 
+Dans le cadre de ce projet, j’ai utilisé l'intelligence artificielle (OpenAI) comme outil d’assistance pour la résolution de problèmes techniques, l’explicitation de certaines étapes méthodologiques, la reformulation de passages du rapport, l’aide à la mise en page ainsi que la vérification de la cohérence du travail final.
 
 ### Téléchargement du projet
 
