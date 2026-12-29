@@ -27,7 +27,7 @@ Au cours de mon cursus en géosciences, j’ai développé des compétences dans
 | AMENTERR-3 : Projet d'aménagement d'une commune | Projet d’aménagement du territoire portant sur la commune de Lonay, réalisé durant la deuxième année de bachelor lors du cours "Aménagement du territoire" et présenté sur Canva. | J’ai travaillé à l’échelle d’une commune afin d’aborder les questions d’aménagement dans un contexte territorial concret. | [Présentation du projet sur Lonay – Canva](https://www.canva.com/design/DAHKNGgtMnI/RyhSoW3nOm3lAjilRzf6GA/edit). |
 | Composition et interprétation de morceaux de rap (hors cursus) | Écriture, enregistrement et publication de morceaux de rap sur mon compte SoundCloud sous le nom d’artiste Ankaa. | J’écrivais des textes depuis longtemps et j’ai décidé de me mettre au rap afin de mettre mes écrits en musique et de les partager avec d’autres personnes. | Enregistrements audio disponibles sur [mon compte SoundCloud – Ankaa](https://soundcloud.com/user-892661325). |
 
-Les deux compétences liées à la durabilité ont été travaillées dans le cadre d’un cours portant notamment sur le métabolisme social et les alternatives au système actuel. Je ne dispose plus de preuves de mes travaux pour GESTSOCIFLUX-1.
+
 
 ---
 
